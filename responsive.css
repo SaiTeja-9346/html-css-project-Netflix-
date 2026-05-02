@@ -1,0 +1,66 @@
+@media (max-width:600px){
+   nav{
+    display: none;
+   } 
+   .logo{
+    width: 100%;
+   }
+   .fd h1{
+    font-size: 20px;
+    font-weight: 900;
+   }
+   .fd p{
+    font-weight: 300;
+    font-size: 15px;
+  }
+    .fd input{
+    width: 150px;
+    height: 30px;
+    
+  }
+  .fd button{
+    width: 100px;
+    height: 30px;
+    
+  }
+  .trend{
+    width: 50%;
+  }
+  .reason{
+    width: 100%;
+  }
+
+}
+@media (max-width:1000px){
+   nav{
+    display: none;
+   } 
+   .logo{
+    width: 100%;
+   }
+   .fd h1{
+    font-size: 30px;
+    font-weight: 900;
+   }
+   .fd p{
+    font-weight: 300;
+    font-size: 15px;
+  }
+    .fd input{
+    width: 150px;
+    height: 30px;
+    
+  }
+  .fd button{
+    width: 100px;
+    height: 30px;
+    
+  }
+  .trend{
+    width: 50%;
+  }
+  .reason{
+    width: 100%;
+  }
+
+}
